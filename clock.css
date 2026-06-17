@@ -1,0 +1,26 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#dff;
+}
+
+.clock{
+    width:350px;
+    margin:auto;
+    margin-top:50px;
+    padding:30px;
+    background:gray;
+    border-radius:40px;
+}
+
+#date{
+    font-size:25px;
+    color:lightgreen;
+    margin-bottom:20px;
+}
+
+#time{
+    font-size:50px;
+    color:lightgreen;
+    font-weight:bold;
+}
